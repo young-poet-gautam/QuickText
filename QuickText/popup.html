@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuickText</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>QuickText</h2>
+            <p>Your Personal Text Expander</p>
+        </div>
+
+        <div class="form-container">
+            <input type="text" id="shortcode-input" placeholder="Enter shortcode (e.g., email)">
+            <textarea id="sentence-input" rows="3" placeholder="Enter the full sentence to expand..."></textarea>
+            <button id="add-btn" class="btn btn-primary">Add Snippet</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="snippets-header">
+            <h3>Saved Snippets</h3>
+            <div class="io-buttons">
+                <button id="import-btn" class="btn btn-secondary">Import</button>
+                <button id="export-btn" class="btn btn-secondary">Export</button>
+                <input type="file" id="import-file-input" accept=".txt" style="display: none;">
+            </div>
+        </div>
+        <div id="snippets-list">
+            </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
